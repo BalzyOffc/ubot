@@ -1,5 +1,15 @@
 {
-  "users": [],
+  "users": [
+    {
+      "id": 8702679938,
+      "role": "partner",
+      "name": "",
+      "username": "",
+      "addedBy": 6297215863,
+      "addedByName": "bàłJī #4Tos",
+      "added": "2026-12-19"
+    }
+  ],
   "settings": {
     "notifyGroups": [
       -1004410353080
