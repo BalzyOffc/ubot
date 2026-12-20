@@ -78,5 +78,51 @@
       -1004410353080
     ]
   },
-  "vouchers": []
+  "vouchers": [
+    {
+      "h": "02acfd723a5e6311df8cd9edcf722c0e365d2ffea630c8a5ea346f5a9b9806d2",
+      "hint": "MGDS",
+      "days": 30,
+      "by": 6297215863,
+      "byName": "bàłJī #4Tos",
+      "byRole": "highowner",
+      "created": "2026-12-20"
+    },
+    {
+      "h": "3453f57751ef6ef6489069ad1ca48ae36d1e69e1cc547b50d6b877c94dc878a0",
+      "hint": "8S4B",
+      "days": 30,
+      "by": 6297215863,
+      "byName": "bàłJī #4Tos",
+      "byRole": "highowner",
+      "created": "2026-12-20"
+    },
+    {
+      "h": "b0b5186726284bd25691035b04f64e14abae45f0b16c123973a5e6ccbd92895e",
+      "hint": "YMAT",
+      "days": 30,
+      "by": 6297215863,
+      "byName": "bàłJī #4Tos",
+      "byRole": "highowner",
+      "created": "2026-12-20"
+    },
+    {
+      "h": "2c5d5ac124a2fdffc891f1ac462c0a0e7901605fe46e8c0d018259c0e9c678d1",
+      "hint": "LB3S",
+      "days": 30,
+      "by": 6297215863,
+      "byName": "bàłJī #4Tos",
+      "byRole": "highowner",
+      "created": "2026-12-20"
+    },
+    {
+      "h": "ed06c75c554c5489930fcefb1c4109b5370c7a6e3030927572bb53456daf1047",
+      "hint": "8FW8",
+      "days": 30,
+      "by": 6297215863,
+      "byName": "bàłJī #4Tos",
+      "byRole": "highowner",
+      "created": "2026-12-20"
+    }
+  ]
 }
